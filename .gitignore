@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# PlatformIO / Arduino build artefacts
+.pio/
+build/
+.cache/
+
+# Editor / operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local instrument exports (commit curated CSV data instead)
+*.wfm
+*.isf
+*.bin
