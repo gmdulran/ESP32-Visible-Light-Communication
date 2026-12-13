@@ -1,0 +1,1 @@
+run_id,date_utc,experiment,trial,distance_m,angle_deg,ambient_lux,bit_rate_bps,tx_bits,rx_compared_bits,bit_errors,tx_packets,rx_valid_packets,elapsed_s,received_mean_adc,received_peak_to_peak_adc,notes
