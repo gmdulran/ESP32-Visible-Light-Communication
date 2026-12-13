@@ -62,6 +62,12 @@ See [hardware/components.md](hardware/components.md), [transmitter design](hardw
 - `results/` — plots, tables and interpretation
 - `media/` — photographs and oscilloscope captures
 
+## Related VLC Presentation
+
+A separate presentation explores VLC-based indoor positioning, including received-signal-strength (RSS), trilateration and fingerprinting. It provides broader VLC context but is not a description of this repository's ESP32 OOK data-communication prototype.
+
+See [presentations/README.md](presentations/README.md) for its scope and file location.
+
 ## Research workflow
 
 1. Verify each circuit independently with a current-limited supply.
